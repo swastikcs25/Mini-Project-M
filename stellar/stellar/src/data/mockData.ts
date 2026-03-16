@@ -1,0 +1,93 @@
+
+import { ResumeData } from "../types/resume";
+
+export const sampleResumeData: ResumeData = {
+  personalInfo: {
+    firstName: "Alex",
+    lastName: "Morgan",
+    title: "Senior Software Engineer",
+    email: "alex.morgan@example.com",
+    phone: "(555) 123-4567",
+    location: "San Francisco, CA",
+    website: "www.alexmorgan.dev",
+    summary: "Experienced software engineer with a passion for building scalable web applications. Skilled in React, TypeScript, and Node.js. Strong problem-solving abilities and a track record of delivering high-quality products.",
+  },
+  education: [
+    {
+      id: "edu-1",
+      institution: "University of California, Berkeley",
+      degree: "Master of Science",
+      fieldOfStudy: "Computer Science",
+      startDate: "2015",
+      endDate: "2017",
+      description: "Focus on distributed systems and machine learning. Research assistant for cloud computing lab.",
+    },
+    {
+      id: "edu-2",
+      institution: "Stanford University",
+      degree: "Bachelor of Science",
+      fieldOfStudy: "Software Engineering",
+      startDate: "2011",
+      endDate: "2015",
+      description: "Dean's List, Computer Science Club President, Senior Project: Developed a real-time collaborative code editor.",
+    },
+  ],
+  experience: [
+    {
+      id: "exp-1",
+      company: "TechGiant Inc.",
+      position: "Senior Software Engineer",
+      location: "San Francisco, CA",
+      startDate: "Jan 2020",
+      endDate: "Present",
+      current: true,
+      description: "Lead a team of 5 developers building a next-generation e-commerce platform. Implemented microservices architecture using Node.js and Docker. Reduced page load times by 40% through optimized rendering and code splitting.",
+    },
+    {
+      id: "exp-2",
+      company: "StartupRocket",
+      position: "Frontend Developer",
+      location: "San Francisco, CA",
+      startDate: "Jun 2017",
+      endDate: "Dec 2019",
+      current: false,
+      description: "Developed responsive user interfaces using React and Redux. Created a component library that improved development efficiency by 30%. Collaborated with UX designers to implement an award-winning user experience.",
+    },
+    {
+      id: "exp-3",
+      company: "Cloud Solutions",
+      position: "Software Engineer Intern",
+      location: "Palo Alto, CA",
+      startDate: "May 2016",
+      endDate: "Aug 2016",
+      current: false,
+      description: "Worked on cloud infrastructure monitoring tools. Designed and implemented a dashboard for real-time system analytics. Automated deployment processes with CI/CD pipelines.",
+    },
+  ],
+  skills: [
+    { id: "skill-1", name: "React", level: 5 },
+    { id: "skill-2", name: "TypeScript", level: 5 },
+    { id: "skill-3", name: "Node.js", level: 4 },
+    { id: "skill-4", name: "GraphQL", level: 4 },
+    { id: "skill-5", name: "Docker", level: 3 },
+    { id: "skill-6", name: "AWS", level: 4 },
+    { id: "skill-7", name: "MongoDB", level: 3 },
+    { id: "skill-8", name: "REST API Design", level: 5 },
+  ],
+  projects: [
+    {
+      id: "proj-1",
+      name: "E-commerce Platform",
+      description: "Built a scalable e-commerce platform with React, Node.js, and MongoDB. Implemented features like product search, cart management, and payment processing.",
+      url: "https://github.com/alexmorgan/ecommerce-platform",
+      technologies: ["React", "Node.js", "MongoDB", "Stripe API"],
+    },
+    {
+      id: "proj-2",
+      name: "Real-time Chat Application",
+      description: "Developed a real-time chat application with features like message threading, file sharing, and end-to-end encryption.",
+      url: "https://github.com/alexmorgan/chat-app",
+      technologies: ["React", "Socket.io", "Express", "Redis"],
+    },
+  ],
+};
